@@ -1,335 +1,455 @@
+"use client";
 
 import React from "react";
 import Link from "next/link";
 
 const courses = [
   {
-    icon: "▦",
-    title: "Mathematics",
-    description: "Concepts to Competitive Exams",
+    title: "HSC 2027",
+    subtitle: "(2nd Year)",
+    subjects: "ICT",
+    icon: <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>,
+    color: "bg-[#0865b5]",
   },
   {
-    icon: "⚛",
-    title: "Physics",
-    description: "Build Strong Fundamentals",
+    title: "HSC 2028",
+    subtitle: "(1st Year)",
+    subjects: "ICT",
+    icon: <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>,
+    color: "bg-[#51258b]",
   },
   {
-    icon: "⚗",
-    title: "Chemistry",
-    description: "Learn with Clarity",
-  },
-  {
-    icon: "▣",
-    title: "All Subject Support",
-    description: "For School & College",
+    title: "Final Model Test - 2027",
+    subtitle: "",
+    subjects: "ICT",
+    icon: <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" /></svg>,
+    color: "bg-[#08785c]",
   },
 ];
 
-const features = [
-  { icon: "♟", title: "Experienced", subtitle: "Faculty" },
-  { icon: "🏆", title: "Proven Results", subtitle: "" },
-  { icon: "↗", title: "Personalized", subtitle: "Attention" },
-  { icon: "▦", title: "Flexible Batches", subtitle: "" },
-];
-
-const testimonials = [
-  {
-    name: "Rahim Ahmed",
-    batch: "HSC 2025",
-    message:
-      "ELC helped me clear my exams with confidence. The teachers are amazing!",
-    initial: "R",
-  },
-  {
-    name: "Nusrat Jahan",
-    batch: "HSC 2025",
-    message:
-      "The best coaching center in town. Highly recommended!",
-    initial: "N",
-  },
-  {
-    name: "Tanvir Hasan",
-    batch: "HSC 2025",
-    message:
-      "Great environment and excellent teaching. I couldn't have done it without them.",
-    initial: "T",
-  },
+const students = [
+  "student1.jpg",
+  "student2.jpg",
+  "student3.jpg",
 ];
 
 export default function Home() {
   return (
-    <main className="w-full overflow-x-hidden bg-white text-[#10264b]">
+    <main className="w-full bg-white text-[#10264b] overflow-hidden">
 
-      {/* Hero Section */}
-      <section
-        className="relative flex min-h-[340px] items-center bg-cover bg-center sm:min-h-[380px] md:min-h-[420px]"
-        style={{
-          backgroundImage:
-            "linear-gradient(90deg, rgba(9,35,73,0.98) 0%, rgba(9,35,73,0.88) 50%, rgba(9,35,73,0.35) 100%), url('https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=1800&q=85')",
-        }}
-      >
-        <div className="mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
-          <div className="max-w-xl text-white">
+      {/* 1. HERO ADVERTISEMENT */}
+      <section className="relative min-h-[350px] md:min-h-[430px] bg-[#092d68] text-white overflow-hidden">
 
-            <h2 className="text-xl font-extrabold leading-tight sm:text-2xl md:text-3xl">
-              Build Your Future with
-              <br className="hidden sm:block" />
-              The <span className="text-yellow-400">Right Guidance</span>
-            </h2>
+        <img
+          src="/banner-students.jpg"
+          alt=""
+          className="absolute inset-0 w-full h-full object-cover opacity-35"
+        />
 
-            <p className="mt-4 text-base leading-relaxed sm:text-lg md:text-xl">
-              Expert coaching, personalized care,
-              <br className="hidden sm:block" />
-              and proven results.
-            </p>
+        <div className="absolute inset-0 bg-gradient-to-r from-[#06265b] via-[#082e69]/90 to-[#082e69]/65" />
 
-            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-5">
+        <div className="relative max-w-7xl mx-auto px-6 py-12 md:py-16">
 
-              <Link
-                href="/Classes"
-                className="rounded-full bg-yellow-400 px-7 py-3 text-center font-bold text-[#10264b] transition hover:bg-yellow-300"
-              >
-                Explore Classes →
-              </Link>
+          <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-6">
 
-              <a
-                href="https://wa.me/8801531864495"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-full border-2 border-white px-7 py-3 text-center font-bold text-white transition hover:bg-white hover:text-[#10264b]"
-              >
-                Contact Us
-              </a>
+            {/* Left Advertisement */}
+            <div>
 
-            </div>
-          </div>
-        </div>
-      </section>
+              <span className="inline-block bg-yellow-400 text-black font-extrabold px-4 py-1.5 rounded-md text-lg">
+                HSC 2027
+              </span>
 
-      {/* About Section */}
-      <section
-        id="about"
-        className="mx-auto max-w-7xl px-4 py-12 sm:px-6 md:py-16 lg:px-8"
-      >
-        <div className="grid items-center gap-8 md:grid-cols-2 md:gap-12">
+              <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-[1.05] mt-4">
+                Final Preparation
+                <br />
+                <span className="text-yellow-400">
+                  Batch
+                </span>
+              </h1>
 
-          <img
-            src="/classpic.png"
-            alt="ELC Classroom"
-            className="h-56 w-full rounded-xl object-cover sm:h-72 md:h-80"
-          />
+              <p className="mt-3 text-base md:text-lg text-blue-100">
+                Get ahead with the best guidance!
+              </p>
 
-          <div>
-            <p className="font-bold text-blue-600">
-              — About ELC
-            </p>
+              <div className="mt-4 space-y-1 text-sm md:text-base">
 
-            <h2 className="mt-2 text-2xl font-extrabold sm:text-3xl md:text-4xl">
-              Your Success, Our Mission
-            </h2>
+                <p>
+                  <span className="text-yellow-400 mr-2">✓</span>
+                  Expert Faculty
+                </p>
 
-            <p className="mt-3 text-sm leading-relaxed text-gray-700 sm:text-base">
-              At ELC, we believe in quality education,
-              dedicated mentorship, and a supportive learning
-              environment. Our expert faculty is here to help
-              you understand, practice, and excel in your
-              academic journey.
-            </p>
+                <p>
+                  <span className="text-yellow-400 mr-2">✓</span>
+                  Focused Preparation
+                </p>
 
-            <Link
-              href="#contact"
-              className="mt-5 inline-block rounded-full bg-yellow-400 px-6 py-3 font-bold text-[#10264b] transition hover:bg-yellow-300"
-            >
-              Know More →
-            </Link>
-          </div>
+                <p>
+                  <span className="text-yellow-400 mr-2">✓</span>
+                  Regular Examinations
+                </p>
 
-        </div>
-      </section>
-
-      {/* Our Success Section */}
-      <section
-        id="courses"
-        className="mx-auto max-w-7xl scroll-mt-20 px-2 py-10 sm:px-4 md:py-14 lg:px-8"
-      >
-
-        <div className="mb-8 text-center">
-          <p className="font-bold text-blue-600">
-            ───── Our Success ─────
-          </p>
-
-          <h2 className="mt-2 text-2xl font-extrabold sm:text-3xl">
-            Our Success
-          </h2>
-        </div>
-
-        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-
-          {["succ1.jpg", "succ2.png", "succ3.png", "succ4.png"].map((image, index) => (
-            <div
-              key={index}
-              className="overflow-hidden rounded-xl border border-blue-100 bg-gray-50 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg"
-            >
-              <img
-                src={`/${image}`}
-                alt={`Success ${index + 1}`}
-                className="w-full h-auto object-contain"
-              />
-            </div>
-          ))}
-
-        </div>
-      </section>
-
-      {/* Why Choose Us */}
-      <section className="mx-auto max-w-7xl px-4 py-8 sm:px-6 md:py-12 lg:px-8">
-
-        <div className="grid grid-cols-2 items-center gap-4 rounded-xl bg-blue-50 p-5 sm:gap-5 sm:p-7 md:grid-cols-5">
-
-          <div className="col-span-2 text-center md:col-span-1 md:text-left">
-            <h2 className="text-2xl font-extrabold">
-              Why Choose Us?
-            </h2>
-
-            <p className="mt-2 text-base sm:text-lg">
-              Because your goals deserve the best support.
-            </p>
-          </div>
-
-          {features.map((feature, index) => (
-            <div
-              key={index}
-              className="flex flex-col items-center justify-center rounded-lg border border-blue-100 bg-white py-5 text-center md:border-0 md:border-l md:border-blue-300 md:bg-transparent md:py-2"
-            >
-              <div className="text-3xl">
-                {feature.icon}
               </div>
 
-              <h3 className="mt-2 text-sm font-bold sm:text-base">
-                {feature.title}
-              </h3>
+              <Link
+                href="/progress"
+                className="inline-block mt-5 bg-yellow-400 text-[#10264b] px-7 py-2 rounded-full font-bold text-sm hover:bg-yellow-300 transition"
+              >
+                Enroll Now →
+              </Link>
 
-              <p className="text-sm font-semibold">
-                {feature.subtitle || "\u00A0"}
-              </p>
             </div>
-          ))}
+
+            {/* Right Bengali Slogan */}
+            <div className="hidden md:flex justify-center items-center">
+
+              <div className="text-center rotate-[-5deg]">
+
+                <h2 className="text-4xl lg:text-5xl font-extrabold leading-tight text-white">
+                  সফলতার
+                  <br />
+                  জন্য সঠিক
+                  <br />
+                  <span className="text-yellow-400">
+                    পথচলা
+                  </span>
+                </h2>
+
+                <div className="w-40 h-1.5 bg-yellow-400 rounded-full mx-auto mt-5 rotate-[-12deg]" />
+
+              </div>
+
+            </div>
+
+          </div>
+
+          {/* Slider Indicators */}
+          <div className="flex justify-center gap-2 mt-9">
+            <span className="w-2 h-2 rounded-full bg-white" />
+            <span className="w-2 h-2 rounded-full bg-white/50" />
+            <span className="w-2 h-2 rounded-full bg-white/50" />
+          </div>
 
         </div>
       </section>
 
-      {/* Testimonials / Achievements */}
-      <section
-        id="testimonials"
-        className="mx-auto max-w-7xl scroll-mt-20 px-2 py-10 sm:px-4 md:py-14 lg:px-8"
-      >
 
-        <div className="mb-8 text-center">
-          <h2 className="text-2xl font-extrabold sm:text-3xl">
-            ── Our Student's Achievements ──
+      {/* 2. OUR COURSES */}
+      <section className="max-w-7xl mx-auto px-5 py-7 md:py-9">
+
+        <div className="text-center mb-6">
+
+          <h2 className="text-2xl font-extrabold">
+            Our Courses
           </h2>
+
+          <p className="text-gray-600 text-sm mt-1">
+            Build a strong foundation for a brighter future
+          </p>
+
         </div>
 
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
 
-          {["student1.jpg", "student2.jpg", "student3.jpg"].map((image, index) => (
+          {courses.map((course, index) => (
+
             <div
               key={index}
-              className="overflow-hidden rounded-xl border border-blue-100 bg-gray-50 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg"
+              className={`${course.color} rounded-xl text-white text-center px-4 py-5 md:py-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition duration-300`}
             >
-              <img
-                src={`/${image}`}
-                alt={`Student Achievement ${index + 1}`}
-                className="w-full h-auto object-contain"
-              />
+
+              <div className="text-3xl mb-2">
+                {course.icon}
+              </div>
+
+              <h3 className="text-xl font-extrabold">
+                {course.title}
+              </h3>
+
+              {course.subtitle && (
+                <p className="text-sm font-semibold">
+                  {course.subtitle}
+                </p>
+              )}
+
+              <p className="text-xs mt-3 text-white/90">
+                {course.subjects}
+              </p>
+
+              <Link
+                href="/progress"
+                className="inline-block mt-4 bg-yellow-400 text-[#10264b] px-6 py-2 rounded-full text-xs font-extrabold hover:bg-yellow-300 transition"
+              >
+                Enroll Now →
+              </Link>
+
             </div>
+
           ))}
 
         </div>
+
       </section>
 
-      {/* Contact CTA */}
-      <section
-        id="contact"
-        className="mx-4 mb-6 scroll-mt-20 rounded-xl bg-[#102b52] px-5 py-8 text-white sm:mx-6 sm:px-8 md:mx-auto md:max-w-7xl md:py-10 lg:px-10"
-      >
 
-        <div className="flex flex-col items-center justify-between gap-6 text-center md:flex-row md:text-left">
+      {/* 3. ABOUT ELC */}
+      <section className="bg-[#f7f9fc] py-9 md:py-12">
 
-          <div>
-            <h2 className="text-xl font-extrabold sm:text-2xl md:text-3xl">
-              Ready to Start Your Journey?
-            </h2>
+        <div className="max-w-7xl mx-auto px-5">
 
-            <p className="mt-2 text-sm sm:text-base">
-              Get in touch with us today!
-            </p>
-          </div>
+          <div className="grid grid-cols-1 md:grid-cols-[0.85fr_1.4fr] gap-7 md:gap-10 items-center">
 
-          <a
-            href="https://wa.me/8801531864495"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-full rounded-full bg-yellow-400 px-8 py-3 text-center font-bold text-[#10264b] transition hover:bg-yellow-300 sm:w-auto"
-          >
-            Contact Us →
-          </a>
-
-        </div>
-      </section>
-
-      {/* Footer */}
-      <footer className="bg-[#0b2345] px-4 py-8 text-white sm:px-6">
-
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 md:flex-row">
-
-          <Link href="/" className="flex items-center gap-3">
-            <img
-              src="/elc.png"
-              alt="ELC Logo"
-              className="h-12 w-14 object-contain"
-            />
-
+            {/* About Text */}
             <div>
-              <h2 className="text-xl font-extrabold">
-                Equation Learning Center
+
+              <h2 className="text-2xl md:text-3xl font-extrabold leading-tight">
+                About ELC
+                <br />
+                Learn. Prepare. Excel.
               </h2>
 
-              <p className="text-xs">
-                Empowering Excellence
+              <p className="text-sm text-gray-700 leading-relaxed mt-4">
+                Equation Learning Center is committed to providing
+                high-quality coaching with experienced faculty,
+                modern teaching methods and a supportive learning
+                environment.
               </p>
+
+              <Link
+                href="/About-Us"
+                className="inline-block mt-4 bg-yellow-400 text-[#10264b] px-6 py-2 rounded-full text-xs font-bold hover:bg-yellow-300 transition"
+              >
+                Know More →
+              </Link>
+
             </div>
-          </Link>
 
-          <div className="flex flex-wrap justify-center gap-x-5 gap-y-3 text-sm">
+            {/* Classroom Image */}
+            <div className="relative">
 
-            <Link href="/" className="transition hover:text-yellow-400">
-              Home
-            </Link>
+              <div className="absolute -left-2 -top-2 bottom-[-5px] w-8 bg-yellow-400 rounded-l-xl" />
 
-            <Link href="/Classes" className="transition hover:text-yellow-400">
-              Classes
-            </Link>
+              <img
+                src="/classpic.png"
+                alt="ELC Classroom"
+                className="relative w-full h-[220px] md:h-[250px] object-cover rounded-xl"
+              />
 
-            <Link href="/About-Us" className="transition hover:text-yellow-400">
-              About Us
-            </Link>
-
-            <a
-              href="https://wa.me/8801531864495"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="transition hover:text-yellow-400"
-            >
-              Contact
-            </a>
+            </div>
 
           </div>
 
         </div>
 
-        <div className="mx-auto mt-7 max-w-7xl border-t border-blue-400/30 pt-5 text-center text-xs text-gray-300">
-          © 2026 ELC. All rights reserved.
+      </section>
+
+
+      {/* 4. STUDENT ACHIEVEMENTS */}
+      <section className="bg-[#082d68] py-8 md:py-10 text-white">
+
+        <div className="max-w-7xl mx-auto px-5">
+
+          <div className="grid grid-cols-1 md:grid-cols-[1fr_1.6fr] gap-8 items-center">
+
+            {/* Trophy and Heading */}
+            <div className="flex flex-col sm:flex-row md:flex-col items-center justify-center gap-5 text-center md:text-left">
+
+              <div className="text-7xl">
+                🏆
+              </div>
+
+              <div>
+
+                <p className="text-sm font-semibold text-blue-200">
+                  Our Students' Success
+                </p>
+
+                <h2 className="text-3xl font-extrabold">
+                  Our <span className="text-yellow-400">Pride</span>
+                </h2>
+
+
+
+              </div>
+
+            </div>
+
+            {/* Student Pictures */}
+            <div className="grid grid-cols-3 gap-3 md:gap-5">
+
+              {students.map((image, index) => (
+
+                <div key={index} className="text-center">
+
+                  <div className="bg-white p-1 rounded-md">
+
+                    <img
+                      src={`/${image}`}
+                      alt={`ELC Student ${index + 1}`}
+                      className="w-full h-28 sm:h-36 md:h-40 object-cover rounded"
+                    />
+
+                  </div>
+
+                </div>
+
+              ))}
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      {/* 5. FOOTER */}
+      <footer className="bg-[#071f46] text-white pt-12 pb-6">
+
+        <div className="max-w-7xl mx-auto px-5">
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-9 pb-10">
+
+            {/* ELC BRAND */}
+            <div>
+
+              <Link href="/" className="flex items-center gap-3">
+
+                <img
+                  src="/elc.png"
+                  alt="ELC Logo"
+                  className="w-14 h-14 object-contain"
+                />
+
+                <div>
+                  <h2 className="text-xl font-extrabold">
+                    Equation Learning Center
+                  </h2>
+
+                  <p className="text-xs text-blue-200">
+                    Empowering Excellence
+                  </p>
+                </div>
+
+              </Link>
+
+              <p className="text-sm text-blue-200 leading-relaxed mt-5">
+                Building strong foundations through quality education,
+                dedicated mentorship and the right guidance.
+              </p>
+
+            </div>
+
+
+            {/* QUICK LINKS */}
+            <div>
+
+              <h3 className="font-extrabold text-lg mb-5 text-yellow-400">
+                Quick Links
+              </h3>
+
+              <div className="flex flex-col gap-3 text-sm text-blue-100">
+
+                <Link href="/" className="hover:text-yellow-400 transition">
+                  Home
+                </Link>
+
+                <Link href="/Classes" className="hover:text-yellow-400 transition">
+                  Our Courses
+                </Link>
+
+                <Link href="/Class-Schedule" className="hover:text-yellow-400 transition">
+                  Class Schedule
+                </Link>
+
+                <Link href="/About-Us" className="hover:text-yellow-400 transition">
+                  About Us
+                </Link>
+
+              </div>
+
+            </div>
+
+
+            {/* OUR COURSES */}
+            <div>
+
+              <h3 className="font-extrabold text-lg mb-5 text-yellow-400">
+                Our Courses
+              </h3>
+
+              <div className="flex flex-col gap-3 text-sm text-blue-100">
+
+                <Link href="/Classes" className="hover:text-yellow-400 transition">
+                  ICT Crash Course
+                </Link>
+
+                
+
+                <Link href="/Classes" className="hover:text-yellow-400 transition">
+                  ICT Full Course
+                </Link>
+
+                <Link href="/Classes" className="hover:text-yellow-400 transition">
+                  All Subject Support
+                </Link>
+
+              </div>
+
+            </div>
+
+
+            {/* CONTACT */}
+            <div>
+
+              <h3 className="font-extrabold text-lg mb-5 text-yellow-400">
+                Get In Touch
+              </h3>
+
+              <div className="flex flex-col gap-4 text-sm text-blue-100">
+
+                <p>
+                  Equation Learning Center
+                </p>
+
+                <a
+                  href="https://wa.me/8801531864495"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-yellow-400 transition"
+                >
+                  WhatsApp: +880 1531-864495
+                </a>
+
+                <a
+                  href="https://wa.me/8801531864495"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block w-fit bg-yellow-400 text-[#10264b] px-5 py-2.5 rounded-full font-bold hover:bg-yellow-300 transition"
+                >
+                  Contact Us →
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          {/* COPYRIGHT */}
+          <div className="border-t border-blue-400/20 pt-5 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-blue-200">
+
+            <p>
+              © 2026 Equation Learning Center. All rights reserved.
+            </p>
+
+            <p>
+              Designed with care for ELC.
+            </p>
+
+          </div>
+
         </div>
 
       </footer>

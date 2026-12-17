@@ -5,53 +5,66 @@ import Link from "next/link";
 const hsc28Schedule = [
     {
         days: "Sunday, Tuesday, Thursday",
-        batch: "Batch-1",
-        time: "8:30 – 9:30 AM",
-    },
-    {
-        days: "Sunday, Tuesday, Thursday",
-        batch: "Batch-2",
-        time: "3:00 – 4:00 PM",
+        batch: (
+            <>
+                Batch-1 <br /> Batch-2
+            </>
+        ),
+        time: (
+            <>
+                8:30 – 9:30 AM <br /> 3:00 – 4:00 PM
+            </>
+        ),
     },
     {
         days: "Saturday, Monday, Wednesday",
-        batch: "Batch-3",
-        time: "4:00 – 5:00 PM",
-    },
-    {
-        days: "Saturday, Monday, Wednesday",
-        batch: "Batch-4",
-        time: "6:00 – 7:00 PM",
+        batch: (
+            <>
+                Batch-3 <br /> Batch-4
+            </>
+        ),
+        time: (
+            <>
+                4:00 – 5:00 PM
+            </>
+
+        ),
+        
     },
 ];
 
 const hsc27Schedule = [
     {
         days: "Sunday, Tuesday, Thursday",
-        batch: "Batch-1",
-        time: "1:00 – 2:00 PM",
-    },
-    {
-        days: "Sunday, Tuesday, Thursday",
-        batch: "Batch-2",
-        time: "6:00 – 7:00 PM",
-    },
-    {
-        days: "Saturday, Monday, Wednesday",
-        batch: "Batch-3",
-        time: "8:30 – 9:30 AM",
-    },
-    {
-        days: "Saturday, Monday, Wednesday",
-        batch: "Batch-4",
-        time: "9:30 – 10:30 AM",
+        batch: (
+            <>
+                Batch-1 <br /> Batch-2
+            </>
+        ),
+        time: (
+            <>
+                1:00 – 2:00 PM <br /> 6:00 – 7:00 PM
+            </>
+        ),
     },
     {
         days: "Saturday, Monday, Wednesday",
-        batch: "Batch-5",
-        time: "1:00 – 2:00 PM",
+        batch: (
+            <>
+                Batch-3 <br /> Batch-4 <br /> Batch-5
+            </>
+        ),
+        time: (
+            <>
+                8:30 – 9:30 AM <br /> 9:30 – 10:30 AM <br /> 1:00 – 2:00 PM
+            </>
+        ),
     },
 ];
+
+
+
+
 
 
 

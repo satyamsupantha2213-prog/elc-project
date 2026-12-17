@@ -5,7 +5,7 @@ const liveNow = [
   {
     icon: "💻",
     subject: "ICT",
-    topic: "Newton's Laws — Live Problem Solving",
+    topic: "Chapter 3 — Live Problem Solving",
     teacher: "Rana Voumik sir",
     batch: "HSC 2026",
     time: "7:00 – 8:30 PM",
@@ -15,13 +15,13 @@ const liveNow = [
 
 
 const schedule = [
-  { day: "Saturday", slots: ["10:00 AM · Physics (SSC)", "7:00 PM · Physics (HSC)"] },
-  { day: "Sunday", slots: ["5:00 PM · Math (HSC)", "6:00 PM · Math (HSC)"] },
-  { day: "Monday", slots: ["7:00 PM · Physics (HSC)"] },
-  { day: "Tuesday", slots: ["6:00 PM · Math (HSC)"] },
+  { day: "Saturday", slots: ["10:00 AM · Chapter 3", "7:00 PM · Chapter 3"] },
+  { day: "Sunday", slots: ["5:00 PM · Chapter 3-problem solving", "6:00 PM · Chapter 3-problem solving"] },
+  { day: "Monday", slots: ["7:00 PM · Chapter-4"] },
+  { day: "Tuesday", slots: ["6:00 PM · Chapter 4-problem solving"] },
   { day: "Wednesday", slots: ["8:00 PM · Q&A Panel"] },
-  { day: "Thursday", slots: ["6:00 PM · Math (HSC)"] },
-  { day: "Friday", slots: ["4:00 PM · Chemistry (SSC)"] },
+  { day: "Thursday", slots: ["6:00 PM · Chapter-5"] },
+  { day: "Friday", slots: ["4:00 PM · Chapter-5"] },
 ];
 
 export default function LiveClasses() {
