@@ -137,7 +137,7 @@ const Navbar = () => {
 
                 {/* Desktop Login Button */}
                 <Link
-                    href="/progress"
+                    href="/Progress"
                     className="hidden rounded-full bg-blue-600 px-6 py-3 text-sm font-bold text-white transition hover:bg-blue-800 lg:block"
                 >
                     Login
