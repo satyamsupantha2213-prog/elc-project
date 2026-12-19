@@ -2,7 +2,7 @@ import React from "react";
 import Link from "next/link";
 
 const featuredSeries = [
-    
+
     {
         icon: "💻",
         title: "HSC ICT — Full Syllabus Series",
@@ -21,7 +21,7 @@ const featuredSeries = [
         ],
         href: "/Recorded-classes/hsc-ict-full",
     },
-    
+
 ];
 
 const subjects = [
@@ -88,7 +88,7 @@ const faqs = [
         q: "Can I watch on mobile?",
         a: "Yes. All recorded classes stream on phone, tablet, and desktop. You can also switch quality manually to save data.",
     },
-    
+
     {
         q: "What if I get stuck on a problem?",
         a: "Every recorded series comes with access to our weekly live doubt session. Bring your question there, or send it to us on WhatsApp any time.",
@@ -101,7 +101,10 @@ const faqs = [
 
 export default function RecordedClasses() {
     return (
-        <main className="w-full overflow-x-hidden bg-white text-[#10264b]">
+        <main
+            className="w-full overflow-x-hidden bg-white text-[#10264b]"
+            style={{ fontFamily: "'Times New Roman', Times, serif" }}
+        >
 
             {/* Hero */}
             <section
@@ -114,14 +117,14 @@ export default function RecordedClasses() {
                 <div className="mx-auto w-full max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
                     <div className="max-w-xl text-white">
 
-                        <p className="text-sm font-bold uppercase tracking-wide text-yellow-400">
+                        <p className="text-sm font-bold uppercase tracking-wide text-red-400">
                             Recorded Classes
                         </p>
 
                         <h1 className="mt-3 text-2xl font-extrabold leading-tight sm:text-3xl md:text-4xl">
                             Full Series,
                             <br className="hidden sm:block" />{" "}
-                            <span className="text-yellow-400">Watch Anytime</span>
+                            <span className="text-red-400">Watch Anytime</span>
                         </h1>
 
                         <p className="mt-4 text-base leading-relaxed sm:text-lg">
@@ -133,7 +136,7 @@ export default function RecordedClasses() {
 
                             <a
                                 href="#featured"
-                                className="rounded-full bg-yellow-400 px-7 py-3 text-center font-bold text-[#10264b] transition hover:bg-yellow-300"
+                                className="rounded-full bg-green-400 px-7 py-3 text-center font-bold text-[#10264b] transition hover:bg-green-300"
                             >
                                 Browse Series →
                             </a>
@@ -178,7 +181,7 @@ export default function RecordedClasses() {
                     </p>
 
                     <h2 className="mt-2 text-2xl font-extrabold sm:text-3xl">
-                        Complete Full-Course Series
+                        <span className="text-red-400">Complete Full-Course Series</span>
                     </h2>
 
                     <p className="mx-auto mt-3 max-w-xl text-sm text-gray-700 sm:text-base">
@@ -262,7 +265,7 @@ export default function RecordedClasses() {
                             <div className="mt-auto border-t border-blue-100 pt-4">
                                 <Link
                                     href={series.href}
-                                    className="block rounded-full bg-yellow-400 px-5 py-2.5 text-center text-sm font-bold text-[#10264b] transition hover:bg-yellow-300"
+                                    className="block rounded-full bg-pink-300 px-5 py-2.5 text-center text-sm font-bold text-[#10264b] transition hover:bg-yellow-300"
                                 >
                                     Start Watching →
                                 </Link>
@@ -339,7 +342,7 @@ export default function RecordedClasses() {
                                 <div className="mt-auto border-t border-blue-100 pt-4">
                                     <Link
                                         href={series.href}
-                                        className="block rounded-full bg-yellow-400 px-4 py-2 text-center text-xs font-bold text-[#10264b] transition hover:bg-yellow-300"
+                                        className="block rounded-full bg-pink-300 px-4 py-2 text-center text-xs font-bold text-[#10264b] transition hover:bg-yellow-300"
                                     >
                                         Watch Series →
                                     </Link>
@@ -452,7 +455,7 @@ export default function RecordedClasses() {
                         href="https://wa.me/8801531864495"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="w-full rounded-full bg-yellow-400 px-8 py-3 text-center font-bold text-[#10264b] transition hover:bg-yellow-300 sm:w-auto"
+                        className="w-full rounded-full bg-pink-300 px-8 py-3 text-center font-bold text-[#10264b] transition hover:bg-yellow-300 sm:w-auto"
                     >
                         Contact Us →
                     </a>

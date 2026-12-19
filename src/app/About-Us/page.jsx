@@ -1,4 +1,3 @@
-
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
@@ -48,11 +47,10 @@ function AboutCoach() {
 
           {/* Text Column */}
           <div
-            className={`transition-all duration-700 ease-out ${
-              isVisible
+            className={`transition-all duration-700 ease-out ${isVisible
                 ? "opacity-100 translate-x-0"
                 : "opacity-0 -translate-x-8"
-            }`}
+              }`}
           >
             <span className="inline-block text-xs font-bold tracking-[0.15em] text-[#c9a96a] mb-4">
               MEET YOUR TEACHER
@@ -102,11 +100,10 @@ function AboutCoach() {
 
           {/* Teacher Photo */}
           <div
-            className={`flex justify-center md:justify-end md:pt-4 transition-all duration-700 ease-out delay-150 ${
-              isVisible
+            className={`flex justify-center md:justify-end md:pt-4 transition-all duration-700 ease-out delay-150 ${isVisible
                 ? "opacity-100 translate-x-0"
                 : "opacity-0 translate-x-8"
-            }`}
+              }`}
           >
             <div className="relative w-full max-w-[320px] md:max-w-[360px]">
 
@@ -133,7 +130,10 @@ function AboutCoach() {
 // Main Homepage
 export default function Home() {
   return (
-    <main className="w-full overflow-x-hidden bg-white text-[#10264b]">
+    <main
+      className="w-full overflow-x-hidden bg-white text-[#10264b]"
+      style={{ fontFamily: "'Times New Roman', Times, serif" }}
+    >
 
       {/* 1. Teacher Introduction */}
       <AboutCoach />
@@ -152,7 +152,7 @@ export default function Home() {
             <h2 className="text-xl font-extrabold leading-tight sm:text-2xl md:text-3xl">
               Build Your Future with
               <br className="hidden sm:block" />
-              The <span className="text-yellow-400">Right Guidance</span>
+              The <span className="text-pink-300">Right Guidance</span>
             </h2>
 
             <p className="mt-4 text-base leading-relaxed sm:text-lg md:text-xl">
@@ -165,7 +165,7 @@ export default function Home() {
 
               <Link
                 href="/Recorded-classes"
-                className="rounded-full bg-yellow-400 px-7 py-3 text-center font-bold text-[#10264b] transition hover:bg-yellow-300"
+                className="rounded-full bg-pink-300 px-7 py-3 text-center font-bold text-[#10264b] transition hover:bg-pink-300"
               >
                 Explore Classes →
               </Link>
@@ -217,7 +217,7 @@ export default function Home() {
 
             <Link
               href="/About-Us"
-              className="mt-5 inline-block rounded-full bg-yellow-400 px-6 py-3 font-bold text-[#10264b] transition hover:bg-yellow-300"
+              className="mt-5 inline-block rounded-full bg-pink-300 px-6 py-3 font-bold text-[#10264b] transition hover:bg-blue-300"
             >
               Know More →
             </Link>
@@ -290,7 +290,7 @@ export default function Home() {
               </h3>
 
               <p className="text-sm font-semibold">
-                {feature.subtitle || "\u00A0"}
+                {feature.subtitle || " "}
               </p>
             </div>
           ))}
@@ -350,7 +350,7 @@ export default function Home() {
             href="https://wa.me/8801531864495"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full rounded-full bg-yellow-400 px-8 py-3 text-center font-bold text-[#10264b] transition hover:bg-yellow-300 sm:w-auto"
+            className="w-full rounded-full bg-pink-300 px-8 py-3 text-center font-bold text-[#10264b] transition hover:bg-yellow-300 sm:w-auto"
           >
             Contact Us →
           </a>
@@ -384,15 +384,15 @@ export default function Home() {
 
           <div className="flex flex-wrap justify-center gap-x-5 gap-y-3 text-sm">
 
-            <Link href="/" className="transition hover:text-yellow-400">
+            <Link href="/" className="transition hover:text-blue-300">
               Home
             </Link>
 
-            <Link href="/Classes" className="transition hover:text-yellow-400">
+            <Link href="/Classes" className="transition hover:text-blue-300">
               Classes
             </Link>
 
-            <Link href="/About-Us" className="transition hover:text-yellow-400">
+            <Link href="/About-Us" className="transition hover:text-blue-300">
               About Us
             </Link>
 
@@ -400,7 +400,7 @@ export default function Home() {
               href="https://wa.me/8801531864495"
               target="_blank"
               rel="noopener noreferrer"
-              className="transition hover:text-yellow-400"
+              className="transition hover:text-blue-300"
             >
               Contact
             </a>

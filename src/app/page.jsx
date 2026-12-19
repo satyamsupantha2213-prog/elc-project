@@ -35,7 +35,7 @@ const students = [
 
 export default function Home() {
   return (
-    <main className="w-full bg-white text-[#10264b] overflow-hidden font-serif">
+    <main className="w-full bg-white text-[#10264b] overflow-hidden" style={{ fontFamily: "'Times New Roman', Times, serif" }}>
 
       {/* 1. HERO ADVERTISEMENT */}
       <section className="relative min-h-[350px] md:min-h-[430px] bg-[#092d68] text-white overflow-hidden">
@@ -295,147 +295,147 @@ export default function Home() {
 
         </div>
 
-    </section>
+      </section>
 
 
-      {/* 5. FOOTER */ }
-  <footer className="bg-[#071f46] text-white pt-12 pb-6">
+      {/* 5. FOOTER */}
+      <footer className="bg-[#071f46] text-white pt-12 pb-6">
 
-    <div className="max-w-7xl mx-auto px-5">
+        <div className="max-w-7xl mx-auto px-5">
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-9 pb-10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-9 pb-10">
 
-        {/* ELC BRAND */}
-        <div>
-
-          <Link href="/" className="flex items-center gap-3">
-
-            <img
-              src="/elc.png"
-              alt="ELC Logo"
-              className="w-14 h-14 object-contain"
-            />
-
+            {/* ELC BRAND */}
             <div>
-              <h2 className="text-xl font-extrabold">
-                Equation Learning Center
-              </h2>
 
-              <p className="text-xs text-blue-200">
-                Empowering Excellence
+              <Link href="/" className="flex items-center gap-3">
+
+                <img
+                  src="/elc.png"
+                  alt="ELC Logo"
+                  className="w-14 h-14 object-contain"
+                />
+
+                <div>
+                  <h2 className="text-xl font-extrabold">
+                    Equation Learning Center
+                  </h2>
+
+                  <p className="text-xs text-blue-200">
+                    Empowering Excellence
+                  </p>
+                </div>
+
+              </Link>
+
+              <p className="text-sm text-blue-200 leading-relaxed mt-5">
+                Building strong foundations through quality education,
+                dedicated mentorship and the right guidance.
               </p>
+
             </div>
 
-          </Link>
 
-          <p className="text-sm text-blue-200 leading-relaxed mt-5">
-            Building strong foundations through quality education,
-            dedicated mentorship and the right guidance.
-          </p>
+            {/* QUICK LINKS */}
+            <div>
 
-        </div>
+              <h3 className="font-extrabold text-lg mb-5 text-red-400">
+                Quick Links
+              </h3>
+
+              <div className="flex flex-col gap-3 text-sm text-blue-100">
+
+                <Link href="/" className="hover:text-red-300 transition">
+                  Home
+                </Link>
+
+                <Link href="/Classes" className="hover:text-red-300 transition">
+                  Our Courses
+                </Link>
+
+                <Link href="/Class-Schedule" className="hover:text-red-300 transition">
+                  Class Schedule
+                </Link>
+
+                <Link href="/About-Us" className="hover:text-red-300 transition">
+                  About Us
+                </Link>
+
+              </div>
+
+            </div>
 
 
-        {/* QUICK LINKS */}
-        <div>
+            {/* OUR COURSES */}
+            <div>
 
-          <h3 className="font-extrabold text-lg mb-5 text-red-400">
-            Quick Links
-          </h3>
+              <h3 className="font-extrabold text-lg mb-5 text-red-400">
+                Our Courses
+              </h3>
 
-          <div className="flex flex-col gap-3 text-sm text-blue-100">
+              <div className="flex flex-col gap-3 text-sm text-blue-100">
 
-            <Link href="/" className="hover:text-red-300 transition">
-              Home
-            </Link>
+                <Link href="/Classes" className="hover:text-pink-300 transition">
+                  ICT Crash Course
+                </Link>
 
-            <Link href="/Classes" className="hover:text-red-300 transition">
-              Our Courses
-            </Link>
 
-            <Link href="/Class-Schedule" className="hover:text-red-300 transition">
-              Class Schedule
-            </Link>
 
-            <Link href="/About-Us" className="hover:text-red-300 transition">
-              About Us
-            </Link>
+                <Link href="/Classes" className="hover:text-pink-300 transition">
+                  ICT Full Course
+                </Link>
+
+                <Link href="/Classes" className="hover:text-pink-300 transition">
+                  All Subject Support
+                </Link>
+
+              </div>
+
+            </div>
+
+
+            {/* CONTACT */}
+            <div>
+
+              <h3 className="font-extrabold text-lg mb-5 text-red-400">
+                Get In Touch
+              </h3>
+
+              <div className="flex flex-col gap-4 text-sm text-blue-100">
+
+
+                <a
+                  href="https://wa.me/8801531864495"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block w-fit bd bg-amber-600 text-[#10264b] px-5 py-2.5 rounded-full font-bold hover:bg-pink-300 transition"
+                >
+                  Contact Us →
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          {/* COPYRIGHT */}
+          <div className="border-t border-blue-400/20 pt-5 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-blue-200">
+
+            <p>
+              © 2026 Equation Learning Center. All rights reserved.
+            </p>
+
+            <p>
+              Designed with care for ELC.
+            </p>
 
           </div>
 
         </div>
 
-
-        {/* OUR COURSES */}
-        <div>
-
-          <h3 className="font-extrabold text-lg mb-5 text-red-400">
-            Our Courses
-          </h3>
-
-          <div className="flex flex-col gap-3 text-sm text-blue-100">
-
-            <Link href="/Classes" className="hover:text-pink-300 transition">
-              ICT Crash Course
-            </Link>
-
-
-
-            <Link href="/Classes" className="hover:text-pink-300 transition">
-              ICT Full Course
-            </Link>
-
-            <Link href="/Classes" className="hover:text-pink-300 transition">
-              All Subject Support
-            </Link>
-
-          </div>
-
-        </div>
-
-
-        {/* CONTACT */}
-        <div>
-
-          <h3 className="font-extrabold text-lg mb-5 text-red-400">
-            Get In Touch
-          </h3>
-
-          <div className="flex flex-col gap-4 text-sm text-blue-100">
-
-            
-            <a
-              href="https://wa.me/8801531864495"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block w-fit bd bg-amber-600 text-[#10264b] px-5 py-2.5 rounded-full font-bold hover:bg-pink-300 transition"
-            >
-              Contact Us →
-            </a>
-
-          </div>
-
-        </div>
-
-      </div>
-
-
-      {/* COPYRIGHT */}
-      <div className="border-t border-blue-400/20 pt-5 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-blue-200">
-
-        <p>
-          © 2026 Equation Learning Center. All rights reserved.
-        </p>
-
-        <p>
-          Designed with care for ELC.
-        </p>
-
-      </div>
-
-    </div>
-
-  </footer>
+      </footer>
 
     </main >
   );

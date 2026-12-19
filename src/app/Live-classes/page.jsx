@@ -10,7 +10,7 @@ const liveNow = [
     batch: "HSC 2026",
     time: "7:00 – 8:30 PM",
   },
- 
+
 ];
 
 
@@ -26,7 +26,10 @@ const schedule = [
 
 export default function LiveClasses() {
   return (
-    <main className="w-full overflow-x-hidden bg-white text-[#10264b]">
+    <main
+      className="w-full overflow-x-hidden bg-white text-[#10264b]"
+      style={{ fontFamily: "'Times New Roman', Times, serif" }}
+    >
 
       {/* Hero */}
       <section
@@ -39,14 +42,14 @@ export default function LiveClasses() {
         <div className="mx-auto w-full max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
           <div className="max-w-xl text-white">
 
-            <p className="text-sm font-bold uppercase tracking-wide text-yellow-400">
+            <p className="text-sm font-bold uppercase tracking-wide text-red-400">
               Live Classes
             </p>
 
             <h1 className="mt-3 text-2xl font-extrabold leading-tight sm:text-3xl md:text-4xl">
               Learn Live with Our
               <br className="hidden sm:block" />{" "}
-              <span className="text-yellow-400">Expert Faculty</span>
+              <span className="text-red-300">Expert Faculty</span>
             </h1>
 
             <p className="mt-4 text-base leading-relaxed sm:text-lg">
@@ -60,7 +63,7 @@ export default function LiveClasses() {
                 href="https://wa.me/8801531864495"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-full bg-yellow-400 px-7 py-3 text-center font-bold text-[#10264b] transition hover:bg-yellow-300"
+                className="rounded-full bg-green-400 px-7 py-3 text-center font-bold text-[#10264b] transition hover:bg-yellow-300"
               >
                 Join a Live Class →
               </a>
@@ -88,8 +91,8 @@ export default function LiveClasses() {
             ───── Live Now ─────
           </p>
 
-          <h2 className="mt-2 text-2xl font-extrabold sm:text-3xl">
-            Sessions Happening Today
+          <h2 className="mt-2 text-2xl font-extrabold sm:text-3xl ">
+            <span className="text-red-400">Sessions Happening Today</span>
           </h2>
         </div>
 
@@ -141,7 +144,7 @@ export default function LiveClasses() {
                   href="https://wa.me/8801531864495"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="rounded-full bg-yellow-400 px-5 py-2 text-xs font-bold text-[#10264b] transition hover:bg-yellow-300"
+                  className="rounded-full bg-pink-300 px-5 py-2 text-xs font-bold text-[#10264b] transition hover:bg-pink-300"
                 >
                   Join Now →
                 </a>
@@ -153,7 +156,6 @@ export default function LiveClasses() {
         </div>
       </section>
 
-     
 
       {/* Weekly Schedule */}
       <section
@@ -217,7 +219,7 @@ export default function LiveClasses() {
             href="https://wa.me/8801531864495"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full rounded-full bg-yellow-400 px-8 py-3 text-center font-bold text-[#10264b] transition hover:bg-yellow-300 sm:w-auto"
+            className="w-full rounded-full bg-pink-300 px-8 py-3 text-center font-bold text-[#10264b] transition hover:bg-pink-300 sm:w-auto"
           >
             Contact Us →
           </a>

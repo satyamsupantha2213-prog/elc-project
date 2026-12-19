@@ -1,4 +1,3 @@
-
 import React from "react";
 import Link from "next/link";
 
@@ -29,7 +28,7 @@ const hsc28Schedule = [
             </>
 
         ),
-        
+
     },
 ];
 
@@ -101,9 +100,8 @@ const ScheduleTable = ({ title, schedule }) => {
                             {schedule.map((item, index) => (
                                 <tr
                                     key={index}
-                                    className={`transition hover:bg-blue-100 ${
-                                        index % 2 === 0 ? "bg-white" : "bg-blue-50"
-                                    }`}
+                                    className={`transition hover:bg-blue-100 ${index % 2 === 0 ? "bg-white" : "bg-blue-50"
+                                        }`}
                                 >
                                     <td className="px-4 py-3 text-sm font-semibold sm:text-base">
                                         {item.days.split(", ").map((day, i) => (
@@ -137,7 +135,10 @@ const ScheduleTable = ({ title, schedule }) => {
 
 export default function ClassSchedule() {
     return (
-        <main className="w-full overflow-x-hidden bg-white text-[#10264b]">
+        <main
+            className="w-full overflow-x-hidden bg-white text-[#10264b]"
+            style={{ fontFamily: "'Times New Roman', Times, serif" }}
+        >
 
             {/* Hero Section */}
             <section
@@ -151,11 +152,11 @@ export default function ClassSchedule() {
 
                     <div className="max-w-2xl text-white">
 
-                        <div className="mb-4 h-1 w-20 rounded-full bg-yellow-400"></div>
+                        <div className="mb-4 h-1 w-20 rounded-full bg-green-400"></div>
 
                         <h1 className="text-4xl font-extrabold leading-tight sm:text-5xl md:text-6xl">
                             Class{" "}
-                            <span className="text-yellow-400">
+                            <span className="text-red-400">
                                 Schedule
                             </span>
                         </h1>
@@ -243,7 +244,7 @@ export default function ClassSchedule() {
                         href="https://wa.me/8801531864495"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="w-full rounded-full bg-yellow-400 px-8 py-3 text-center font-bold text-[#10264b] transition hover:bg-yellow-300 sm:w-auto"
+                        className="w-full rounded-full bg-pink-300 px-8 py-3 text-center font-bold text-[#10264b] transition hover:bg-pink-200 sm:w-auto"
                     >
                         Contact Us →
                     </a>
@@ -281,28 +282,28 @@ export default function ClassSchedule() {
 
                         <Link
                             href="/"
-                            className="transition hover:text-yellow-400"
+                            className="transition hover:text-pink-300"
                         >
                             Home
                         </Link>
 
                         <Link
                             href="/Classes"
-                            className="transition hover:text-yellow-400"
+                            className="transition hover:text-pink-300"
                         >
                             Classes
                         </Link>
 
                         <Link
                             href="/Class-Schedule"
-                            className="text-yellow-400"
+                            className="transition hover:text-pink-300"
                         >
                             Class Schedule
                         </Link>
 
                         <Link
                             href="/Curriculum"
-                            className="transition hover:text-yellow-400"
+                            className="transition hover:text-pink-300"
                         >
                             Curriculum
                         </Link>
@@ -311,7 +312,7 @@ export default function ClassSchedule() {
                             href="https://wa.me/8801531864495"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="transition hover:text-yellow-400"
+                            className="transition hover:text-pink-300"
                         >
                             Contact
                         </a>
